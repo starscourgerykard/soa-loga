@@ -1,13 +1,13 @@
-package com.api.auto;
+package com.api.delivery;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class AutosApplication {
+public class DeliveryApplication {
 
 	public static void main(String[] args) {
-		SpringApplication.run(AutosApplication.class, args);
+		SpringApplication.run(DeliveryApplication.class, args);
 	}
 
 }
